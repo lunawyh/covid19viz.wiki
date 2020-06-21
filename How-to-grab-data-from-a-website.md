@@ -19,3 +19,21 @@ There are 3 ways:
             f.write(r.content)
 
 3. selenium
+
+        from selenium import webdriver
+
+        from selenium.webdriver.common.keys import Keys
+
+        from selenium.webdriver.common.action_chains import ActionChains
+
+        driver = webdriver.Chrome()
+
+        driver.get(url_of_website)
+
+        time.sleep(5)
+
+        page_text = driver.page_source
+
+        with open(file_to_be_saved, "w") as fp:
+
+            fp.write(page_text.encode('utf8'))
