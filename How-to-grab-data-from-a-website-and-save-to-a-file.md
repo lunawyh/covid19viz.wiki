@@ -1,4 +1,4 @@
-There are 3 ways:
+There are 3 ways to grab data from a website and save the content to a file:
 
 1. urllib
 
