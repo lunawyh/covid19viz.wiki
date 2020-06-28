@@ -1,5 +1,6 @@
 1. parsing a date from a web page 
 
+        from lxml import html
         #code
         c_tree = html.fromstring(page_content)
 
@@ -17,6 +18,8 @@
                 break
 2. Parse a link
 
+        from lxml import html
+        #code
         tree = html.fromstring(htmlPage.content)
         division = tree.xpath('//p//a/@href')
         link = division[0]
@@ -25,5 +28,6 @@
 
 3. Parse a relative element
 
-        c_tree = html.fromstring(c_page.content)
+        from lxml import html
+        #code        c_tree = html.fromstring(c_page.content)
         l_text_data = c_tree.xpath('//tbody//tr//p/text()')
