@@ -15,5 +15,12 @@
                 self.name_file = dt_obj.strftime('%Y%m%d')
                 self.now_date = dt_obj.strftime('%m/%d/%Y')
                 break
+2. 
+
+        tree = html.fromstring(htmlPage.content)
+        division = tree.xpath('//p//a/@href')
+        link = division[0]
+        link = "https://www.mass.gov" + link
+        print("  get link: " + link)
 
 2.
