@@ -1,7 +1,17 @@
 1. parsing a date from a web page 
 
+#code
 c_tree = html.fromstring(page_content)
 
 se_dates = c_tree.xpath('//span[@id="updatedDate"]/text()')
+
+for se_data in se_dates:
+            if('2020' in se_data):
+                print('      updated date', se_data)
+                # update file name
+                dt_obj = datetime.datetime.strptime(se_data, '%m/%d/%Y')
+                self.name_file = dt_obj.strftime('%Y%m%d')
+                self.now_date = dt_obj.strftime('%m/%d/%Y')
+                break
 
 2.
