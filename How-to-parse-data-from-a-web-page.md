@@ -23,7 +23,7 @@
         link = "https://www.mass.gov" + link
         print("  get link: " + link)
 
-3.     Parse a relative element
+3. Parse a relative element
 
         c_tree = html.fromstring(c_page.content)
         l_dates = c_tree.xpath('//tbody//tr//p/text()')
