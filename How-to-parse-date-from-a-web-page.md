@@ -23,4 +23,7 @@
         link = "https://www.mass.gov" + link
         print("  get link: " + link)
 
-2.
+3.     
+
+        c_tree = html.fromstring(c_page.content)
+        l_dates = c_tree.xpath('//tbody//tr//p/text()')
