@@ -15,7 +15,7 @@
                 self.name_file = dt_obj.strftime('%Y%m%d')
                 self.now_date = dt_obj.strftime('%m/%d/%Y')
                 break
-2. 
+2. Parse a link
 
         tree = html.fromstring(htmlPage.content)
         division = tree.xpath('//p//a/@href')
@@ -23,7 +23,7 @@
         link = "https://www.mass.gov" + link
         print("  get link: " + link)
 
-3.     
+3.     Parse a relative element
 
         c_tree = html.fromstring(c_page.content)
         l_dates = c_tree.xpath('//tbody//tr//p/text()')
