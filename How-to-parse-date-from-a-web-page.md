@@ -1,11 +1,11 @@
 1. parsing a date from a web page 
 
 #code
-c_tree = html.fromstring(page_content)
+        c_tree = html.fromstring(page_content)
 
-se_dates = c_tree.xpath('//span[@id="updatedDate"]/text()')
+        se_dates = c_tree.xpath('//span[@id="updatedDate"]/text()')
 
-for se_data in se_dates:
+        for se_data in se_dates:
 
             if('2020' in se_data):
 
