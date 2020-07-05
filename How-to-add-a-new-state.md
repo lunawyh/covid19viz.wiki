@@ -19,7 +19,7 @@ Following steps to add new state, then add more codes and make it better:
 
     ./st/dataGrab(type_download).py
 
-2. run program to test all functions, and press shortcuts keys like F7 etc.
+6. run program to test all functions, and press shortcuts keys like F7 etc.
 
     python covid.py
 
