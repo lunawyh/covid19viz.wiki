@@ -2,7 +2,7 @@
 
 2. Rename current directory in file manager
 
-3. run git clone (URL) in command prompt
+3. run git clone https://github.com/lunawyh/covid19viz.git in command prompt
 
 4. cd into new directory
 
