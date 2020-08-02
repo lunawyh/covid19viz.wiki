@@ -1,4 +1,5 @@
 Following steps to add new state, then add more codes and make it better:
+
 1. add brief name the state (for example ST) to the 1st line of 
 
     ../state.txt
@@ -15,11 +16,13 @@ Following steps to add new state, then add more codes and make it better:
 
     covid.py
 
-5. create a special python file to grab data, and then finish parsing updating date and cases data in
+    You can copy and modify the template paragraph of codes with comments "# This is a template entry into one state, to COPY and MODIFY, do NOT REMOVE or CHANGE"
 
-    ./st/dataGrab(type_download).py
+5. Edit the special python file, which is generated automatically to grab data, and then finish parsing updating date and cases data in
 
-6. run program to test all functions, and press shortcuts keys like F7 etc.
+    ./st/dataGrab(state name).py
+
+6. run program to test all functions, and press shortcuts keys like F5, F3 or F7 etc.
 
     python covid.py
 
