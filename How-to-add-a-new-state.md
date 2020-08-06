@@ -6,7 +6,7 @@ Following steps to add new state, then add more codes and make it better:
 
 2. run program to generate basic codes
 
-    python covid.py
+    python coviz.py
 
 3. change the configuration file of the state with inputting map image of the state, website link of COVID-19 by state officer and full name of the state in
  
@@ -14,7 +14,7 @@ Following steps to add new state, then add more codes and make it better:
 
 4. define the type_download in above file, and then add this unique number for downloading data in 
 
-    covid.py
+    coviz.py
 
     You can copy and modify the template paragraph of codes with comments "# This is a template entry into one state, to COPY and MODIFY, do NOT REMOVE or CHANGE"
 
