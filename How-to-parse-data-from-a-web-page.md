@@ -23,7 +23,18 @@
         link = "https://www.mass.gov" + link
         print("  get link: " + link)
 
-3. Parse a relative element
+3. Parse a test to get a link
+
+        from lxml import html
+        #code
+        tree = html.fromstring(htmlPage.content)
+        l_links = tree.xpath('//p//a')
+        for l_data in l_links:      
+            if('See State Report' in l_data.text_content()):
+                a_address = l_data.get('href')
+                print('  find link at', a_address)
+
+4. Parse a relative element
 
         from lxml import html
         #code        c_tree = html.fromstring(c_page.content)
