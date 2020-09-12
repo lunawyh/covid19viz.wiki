@@ -23,6 +23,6 @@
 
 3.3 array appending and sharping
 
-            l_cases2 = np.reshape(nam_num_case, (len(nam_num_case)/5, 5)).T
-            l_data = np.vstack((l_cases2[0], l_cases2[3], l_cases2[4])).T 
+        l_cases2 = np.reshape(nam_num_case, (len(nam_num_case)/5, 5)).T
+        l_data = np.vstack((l_cases2[0], l_cases2[3], l_cases2[4])).T 
 
