@@ -9,3 +9,9 @@
 3. 2D matrix with numpy
 
     [Python matrix and operations](https://www.programiz.com/python-programming/matrix)
+
+3.1 from list to array
+        
+        arr_data_all = numpy.array(lst_data)
+        # get kinds of date
+        l_dates = sorted( list(set(arr_data_all[1:].T[1])) )
