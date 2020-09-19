@@ -8,7 +8,9 @@
 
 3. Matrices in math class
 
-    [Introduce Matrices](https://www.youtube.com/watch?v=xyAuNHPsq-g)
+    [Introduce Matrices](https://www.youtube.com/watch?v=0oGJTQCy4cQ&list=PLi5giWKc4eO1G8oX3ft8ZuLQr4Y4idgng&index=1)
+
+    [Transpose Matrices](https://www.youtube.com/watch?v=TZrKrNVhbjI&list=PLi5giWKc4eO1G8oX3ft8ZuLQr4Y4idgng&index=5)
 
 4. 2D matrix with numpy
 
