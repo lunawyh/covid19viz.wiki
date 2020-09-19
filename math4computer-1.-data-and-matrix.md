@@ -12,6 +12,8 @@
 
     [Transpose Matrices](https://www.youtube.com/watch?v=TZrKrNVhbjI&list=PLi5giWKc4eO1G8oX3ft8ZuLQr4Y4idgng&index=5)
 
+    [Matrices to solve a system of equations](https://www.youtube.com/watch?v=AUqeb9Z3y3k&list=PLi5giWKc4eO1G8oX3ft8ZuLQr4Y4idgng&index=23)
+
 4. 2D matrix with numpy
 
     [Python matrix and operations](https://www.programiz.com/python-programming/matrix)
