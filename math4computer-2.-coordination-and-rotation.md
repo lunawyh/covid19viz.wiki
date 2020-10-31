@@ -1,6 +1,6 @@
 1.Coordinate plane 
 
-    https://www.khanacademy.org/math/basic-geo/basic-geo-coord-plane
+    [Go to](https://www.khanacademy.org/math/basic-geo/basic-geo-coord-plane)
 
 2. Differential Calculus: Parametric equations, polar coordinates, and vector-valued functions 
 
