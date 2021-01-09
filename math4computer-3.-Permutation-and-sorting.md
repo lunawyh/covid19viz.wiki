@@ -17,3 +17,22 @@
    https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations/combinatorics-probability/v/probability-using-combinations
 
 2. sorting
+
+2.1 Selection sort
+
+   https://www.khanacademy.org/computing/computer-science/algorithms/sorting-algorithms/a/sorting
+
+2.2 Insertion sort
+
+   https://www.khanacademy.org/computing/computer-science/algorithms/insertion-sort/a/insertion-sort
+
+2.3 Merge sort
+
+   https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms
+
+2.4 Quick sort
+
+   https://www.khanacademy.org/computing/computer-science/algorithms/quick-sort/a/overview-of-quicksort
+
+
+
